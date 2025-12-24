@@ -1,0 +1,10 @@
+{% extends 'foodmenu/base.html' %}
+
+{% block content %}
+<div class="item-detail">
+    <h2>{{ item.name }}</h2>
+    <p>{{ item.description }}</p>
+    <p class="price">${{ item.price }}</p>
+    <a href="{% url 'menu' %}">Back to Menu</a>
+</div>
+{% endblock %}
